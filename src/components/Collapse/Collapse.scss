@@ -1,0 +1,62 @@
+@use '../../styles/variables' as v;
+
+.collapse {
+  width: 100%;
+  margin-bottom: 30px;
+
+  &__header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: v.$primary;
+    color: v.$white;
+    padding: 15px 20px;
+    border: none;
+    border-radius: v.$border-radius;
+    cursor: pointer;
+    transition: background-color 0.2s;
+
+    &:hover {
+      background-color: v.$primary-light;
+    }
+  }
+
+  &__title {
+    font-size: 18px;
+    font-weight: 700;
+    text-align: left;
+
+    @media (max-width: v.$mobile) {
+      font-size: 13px;
+    }
+  }
+
+  &__arrow {
+    font-size: 20px;
+    font-weight: 700;
+    transform: rotate(180deg);
+    transition: transform 0.3s ease;
+    display: inline-block;
+
+    &--open {
+      transform: rotate(0deg);
+    }
+  }
+
+  &__content {
+    background-color: v.$background;
+    padding: 25px 20px;
+    border-radius: 0 0 v.$border-radius v.$border-radius;
+
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+      color: v.$text-dark;
+
+      @media (max-width: v.$mobile) {
+        font-size: 13px;
+      }
+    }
+  }
+}

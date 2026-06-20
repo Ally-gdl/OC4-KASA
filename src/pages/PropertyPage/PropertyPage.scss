@@ -1,0 +1,144 @@
+
+@use '../../styles/variables' as v;
+
+.property-page {
+  padding: 40px 100px;
+
+  @media (max-width: v.$mobile) {
+    padding: 20px 20px;
+  }
+
+  &__info {
+    display: flex;
+    justify-content: space-between;  
+    align-items: flex-start;       
+    margin-top: 30px;
+    gap: 20px;
+
+    @media (max-width: v.$mobile) {
+      flex-direction: column;
+    }
+  }
+
+  &__left {
+    flex: 1;  
+  }
+
+  &__right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end; 
+    gap: 20px;
+    flex-shrink: 0;       
+
+    @media (max-width: v.$mobile) {
+      width: 100%;
+      flex-direction: row;       
+      justify-content: space-between;
+      align-items: center;
+      order: -1;                 
+    }
+  }
+
+  &__title {
+    font-size: 36px;
+    font-weight: 700;
+    color: v.$primary; 
+    margin-bottom: 8px;
+
+    @media (max-width: v.$mobile) {
+      font-size: 18px;
+    }
+  }
+
+  &__location {
+    font-size: 18px;
+    color: v.$text-dark;
+    margin-bottom: 16px;
+
+    @media (max-width: v.$mobile) {
+      font-size: 14px;
+    }
+  }
+
+  &__tags {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 10px;
+    margin-bottom: 24px;
+  }
+
+  &__tag {
+    background-color: v.$primary;
+    color: v.$white;
+    padding: 6px 20px;
+    border-radius: v.$border-radius-lg; 
+    font-size: 14px;
+    font-weight: 700;
+
+    @media (max-width: v.$mobile) {
+      font-size: 10px;
+      padding: 4px 12px;
+    }
+  }
+
+  &__collapses {
+    margin-top: 10px;
+  }
+
+  &__host {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    @media (max-width: v.$mobile) {
+      flex-direction: row-reverse; 
+    }
+  }
+
+  &__host-name {
+    font-size: 18px;
+    font-weight: 500;
+    color: v.$primary;
+    text-align: right;
+    max-width: 120px;  
+
+    @media (max-width: v.$mobile) {
+      font-size: 12px;
+      text-align: left;
+    }
+  }
+
+  &__host-avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%; 
+    object-fit: cover;    
+
+    @media (max-width: v.$mobile) {
+      width: 40px;
+      height: 40px;
+    }
+  }
+
+  &__stars {
+    display: flex;
+    gap: 6px;
+  }
+
+  &__star {
+    font-size: 24px;
+
+    @media (max-width: v.$mobile) {
+      font-size: 18px;
+    }
+
+    &--filled {
+      color: v.$primary;
+    }
+
+    &--empty {
+      color: #E0E0E0;
+    }
+  }
+}

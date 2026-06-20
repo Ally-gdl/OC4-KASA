@@ -1,0 +1,17 @@
+@use '../../styles/variables' as v;
+
+.about {
+  padding: 40px 100px;
+
+  @media (max-width: v.$mobile) {
+    padding: 20px 20px;
+  }
+
+  &__collapses {
+    margin-top: 50px;
+
+    @media (max-width: v.$mobile) {
+      margin-top: 20px;
+    }
+  }
+}
